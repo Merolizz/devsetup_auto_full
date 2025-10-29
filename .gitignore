@@ -1,0 +1,16 @@
+*.log
+*.tmp
+*.bak
+.tmp_*
+.bak_*
+/.vscode/
+/.idea/
+/.DS_Store
+Thumbs.db
+node_modules/
+venv/
+__pycache__/
+*.iml
+*.suo
+*.user
+*.db
