@@ -1,0 +1,14 @@
+param(
+    [switch]$Verify,
+    [switch]$NoAdmin,
+    [switch]$WithDocker,
+    [switch]$SkipAndroid,
+    [switch]$SkipVSBuildTools
+)
+
+$ErrorActionPreference = 'Stop'
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+
+function Write-Section($msg) { Write-Host "`n=== $msg ===" -ForegroundColor Cyan }
+function Write-Info($msg)    { Write-Host "[INFO] $msg" -ForegroundColor Gray }
+function Writ

@@ -1,0 +1,32 @@
+Merolizz DevSetup — Quick Commands
+=================================
+
+Windows (PowerShell)
+- Open PowerShell as Administrator (or auto-elevation will prompt).
+- Allow this session: Set-ExecutionPolicy -Scope Process Bypass
+- Change to folder: cd "C:\Users\watch\Downloads\devsetup_auto_full"
+
+Core
+- Full (no Docker): .\devsetup-auto.ps1 -Full -Yes
+- Full + Docker: .\devsetup-auto.ps1 -Full -WithDocker -Yes
+- Light profile: .\devsetup-auto.ps1 -Light -Yes
+- Skip Android + VS tools: .\devsetup-auto.ps1 -Full -Yes -SkipAndroid -SkipVSBuildTools
+- Verify only: .\devsetup-auto.ps1 -Verify
+
+Elevate from non-admin
+- Start-Process powershell -Verb RunAs -ArgumentList '-NoProfile -ExecutionPolicy Bypass -File "C:\Users\watch\Downloads\devsetup_auto_full\devsetup-auto.ps1" -Full -Yes'
+
+
+Linux / macOS (Bash)
+- Make executable: chmod +x ./devsetup-auto.sh
+
+Core
+- Full (no Docker): ./devsetup-auto.sh --full --yes
+- Full + Docker: ./devsetup-auto.sh --full --yes --with-docker
+- Light profile: ./devsetup-auto.sh --light --yes
+- Skip Android: ./devsetup-auto.sh --full --yes --skip-android
+- Verify only: ./devsetup-auto.sh --verify
+
+Notes
+- After installs, open a new terminal for PATH changes to take effect.
+- Docker and Android components are large; installation may take time.
